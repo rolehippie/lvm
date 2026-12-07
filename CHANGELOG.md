@@ -1,5 +1,22 @@
 # Changelog
 
+## [5.1.0](https://github.com/rolehippie/lvm/compare/v5.0.0...v5.1.0) (2026-12-07)
+
+* automated release update [skip ci] ([4c62765](https://github.com/rolehippie/lvm/commit/4c62765112f960cdec05c0170564ee9135570922))
+* automated release update [skip ci] ([d85a4bc](https://github.com/rolehippie/lvm/commit/d85a4bc9ffcf128d0e3bd60ac394b25f7a3a2ec3))
+
+### Dependencies
+
+* **minor:** update dependency community.general to >=14.1.0,<14.2.0 ([#104](https://github.com/rolehippie/lvm/issues/104)) ([e538ba7](https://github.com/rolehippie/lvm/commit/e538ba7a01cbe33e3739d3316132267fc86a8333))
+* **mise:** update dependency pipx:ansible-core to v2.22.1 ([#103](https://github.com/rolehippie/lvm/issues/103)) ([089f6ee](https://github.com/rolehippie/lvm/commit/089f6eed908b92866d53b0827ee40c1508f76408))
+* **mise:** update dependency pipx:ansible-doctor to v8.4.5 ([#99](https://github.com/rolehippie/lvm/issues/99)) ([856a171](https://github.com/rolehippie/lvm/commit/856a171076447e6af9e747a8784286984d0dd812))
+* **mise:** update dependency pipx:ansible-lint to v26.11.1 ([#100](https://github.com/rolehippie/lvm/issues/100)) ([e2aea69](https://github.com/rolehippie/lvm/commit/e2aea69b1549c985ed87eaa7111a4ad5dec72eb2))
+* **mise:** update dependency pipx:molecule to v26.11.1 ([#101](https://github.com/rolehippie/lvm/issues/101)) ([d8ab42a](https://github.com/rolehippie/lvm/commit/d8ab42a1d48bee52ee40fb8c1636b69d3716214f))
+* **mise:** update dependency pipx:molecule to v26.12.0 ([#106](https://github.com/rolehippie/lvm/issues/106)) ([38d8de2](https://github.com/rolehippie/lvm/commit/38d8de2354a1b15eb46d0f802001bc3ee6e6248e))
+* **mise:** update dependency prek to v0.5.12 ([#102](https://github.com/rolehippie/lvm/issues/102)) ([312cb4f](https://github.com/rolehippie/lvm/commit/312cb4fe4ece30b15d7cd62737130b9bb4cb02aa))
+* **mise:** update dependency prek to v0.6.0 ([#105](https://github.com/rolehippie/lvm/issues/105)) ([fd8e382](https://github.com/rolehippie/lvm/commit/fd8e3823ba4c48151bb4b3705bb29e680d437c7c))
+* **mise:** update dependency prek to v0.6.1 ([#107](https://github.com/rolehippie/lvm/issues/107)) ([5bcc93f](https://github.com/rolehippie/lvm/commit/5bcc93f7b9ef5e297e9c2c2b2e12936425673681))
+
 ## [5.0.0](https://github.com/rolehippie/lvm/compare/v4.8.0...v5.0.0) (2026-11-16)
 
 * automated release update [skip ci] ([2979af4](https://github.com/rolehippie/lvm/commit/2979af4d85c7d4b168a77d482629a6b2e21f7a1a))
